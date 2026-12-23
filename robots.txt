@@ -1,0 +1,5 @@
+# Entwurf: vor dem Livegang auf 'Allow: /' umstellen
+User-agent: *
+Disallow: /
+
+Sitemap: https://www.gartenserviceschneider.com/sitemap.xml
